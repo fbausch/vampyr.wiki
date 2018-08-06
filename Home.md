@@ -1,5 +1,7 @@
 Welcome to the Vampyr wiki.
 
+[_Vampyrotheutis infernalis_](https://en.wikipedia.org/wiki/Vampire_squid) is a cephalopod, hence the name _Vampyr_.
+
 **work in progress**
 * Get Vampyr / [[Installation]]
 * [[Motivation and Background]] of Vampyr: What is Vampyr? Why is it needed? How was/is it developed?
